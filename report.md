@@ -2,7 +2,6 @@
 
 - 과목: 운영체제
 - 이름: 고은우
-- 학번: 20220814
 - 분석 대상: UNIX Version 6 (Lions' Commentary 소스, https://warsus.github.io/lions-/)
 - 분석 범위: main() → binit() / iinit(), read() → rdwr() → getf() → readi() → bread() → getblk() / iowait() / brelse()
   - Lions' Commentary Section Three 17장(Buffer Manipulation), Section Four 18장(File Access and Control), 20장(File Systems), Section One 6장(main())
